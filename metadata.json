@@ -1,0 +1,6 @@
+{
+  "name": "FINORA",
+  "description": "Aplikasi keuangan pribadi dan usaha 100% offline dengan Room SQLite, multi-dompet, transaksi, utang piutang, anggaran, aset, tabungan, laporan PDF/XLSX, backup ZIP terenkripsi AES-GCM, serta kunci PIN dan biometrik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">FINORA</string>
+    <string name="app_subtitle">Keuangan Pribadi &amp; Usaha</string>
+    <string name="scope_personal">Pribadi</string>
+    <string name="scope_business">Usaha</string>
+    <string name="scope_combined">Gabungan</string>
+    <string name="nav_dashboard">Beranda</string>
+    <string name="nav_transactions">Transaksi</string>
+    <string name="nav_wallets">Dompet</string>
+    <string name="nav_plan">Rencana</string>
+    <string name="nav_more">Lainnya</string>
+    <string name="notif_channel_debt_name">Pengingat Jatuh Tempo</string>
+    <string name="notif_channel_debt_desc">Notifikasi pengingat utang dan piutang yang mendekati jatuh tempo</string>
+    <string name="notif_channel_recurring_name">Transaksi Berulang</string>
+    <string name="notif_channel_recurring_desc">Notifikasi jadwal pencatatan transaksi berulang otomatis</string>
+    <string name="notif_channel_budget_name">Peringatan Anggaran</string>
+    <string name="notif_channel_budget_desc">Peringatan saat penggunaan anggaran mencapai 80%, 90%, atau 100%</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_archive">Arsipkan</string>
+    <string name="action_confirm">Konfirmasi</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_export">Ekspor</string>
+    <string name="action_back">Kembali</string>
+    <string name="error_invalid_amount">Nominal harus lebih dari Rp0</string>
+    <string name="error_empty_field">Wajib diisi</string>
+    <string name="error_same_wallet">Dompet asal dan tujuan tidak boleh sama</string>
+</resources>
